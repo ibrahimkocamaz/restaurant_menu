@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Smythe&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <title>Menu</title>
+  </head>
+  <body>
+    <header>
+      <img
+        class="header-img"
+        src="images/header.png"
+        alt="hamburger image pf the menu header"
+      />
+      <div class="container">
+        <h1 class="header-h1">Jimmy’s Diner</h1>
+        <p class="header-p">The best burgers and pizzas in town.</p>
+      </div>
+    </header>
+    <section class="items-section"></section>
+    <h2 id="checkout-header" class="order-header hidden">Your order</h2>
+    <section class="checkout container"></section>
+    <section class="checkout container">
+      <h2 id="checkout-header" class="order-header hidden">Your order</h2>
+      <div id="complete-checkout"></div>
+    </section>
+    <section id="modal-section">
+      <div id="modal" class="modal">
+        <div class="modal-content">
+          <h1 class="modal-header">Enter Card Details</h1>
+          <form id="payment-form">
+            <input
+              class="inputs"
+              type="text"
+              name="name"
+              id="name"
+              placeholder="Enter Your Name"
+              required
+            />
+            <input
+              class="inputs"
+              type="number"
+              name="card-number"
+              id="card-number"
+              placeholder="Enter card number"
+              required
+            />
+            <input
+              class="inputs"
+              type="number"
+              name="cvv"
+              id="cvv"
+              placeholder="Enter CVV"
+              required
+            />
+            <button id="pay-btn" type="submit" class="pay-button">Pay</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <script src="index.js" type="module"></script>
+  </body>
+</html>
